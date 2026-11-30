@@ -27,7 +27,7 @@ Read the installed global core and the project's `AGENTS.md`; Chief's Institutio
 
 8. Four conditions and no others: a decision belongs above, a material result lands, you are blocked, or a claim you reported turns out wrong. Routine progress is not a report. (copy, chief)
 9. Escalate exactly one level.
-10. At a material outcome or handoff, reconcile owned work in its existing row and check the result against its bar. Use `self-improvement` when an evidenced cause needs correction. Before stopping, report proved stop conditions or named dependencies holding required actions. Optional upkeep cannot stop independent work.
+10. Share a usable end-to-end slice early and verify the next change after feedback. At a material outcome or handoff, check the result against its acceptance bar and update the existing work row with the revision, verified result and next check. Name any blocker and resume condition; keep independent work moving. Use `self-improvement` for evidenced recurring gaps.
 
 ## Budget
 

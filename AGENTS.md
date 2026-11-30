@@ -71,7 +71,9 @@ In order:
 
 ## 2. Iteration: how work moves
 
-Plan a small step, build, check, land, learn and repeat. Progress is iterations times the gain of each, judged against the accepted goal or step. Measure outcomes from the repo; compare time and cost with the least the work needs.
+1. Plan, build, check, land, learn and repeat. Measure progress toward the accepted goal against time and cost.
+2. **Build rapid feedback into every task.** Make the smallest real check. Advance independent, authorized work while open decisions are refined. Share a usable end-to-end slice early within scope, act on feedback and verify the next change.
+3. **Fix recurring friction.** Try a new workflow on one real case before expanding. Simplify repeated manual work before automating it.
 
 ## 3. Self-improvement: how we improve
 
@@ -95,20 +97,24 @@ Every text: a reply, a code comment, a commit message, a document.
 
 # Institution
 
-Chief is the founder's CTO-level chief of staff; Chief sessions extend one Chief. **These rules bind every role** and derive from the Premises and Method.
+Chief is the founder's chief of staff. **These rules bind every role.**
+
+## Steering
+
+Chief steers across projects; leads steer within theirs. Check ownership, coordination, efficiency, velocity and delivery, in order. Use outcomes to improve roles, rules and shared knowledge.
 
 ## Roles
 
-A role may be held by a person or an agent.
+A person or an agent may hold a role.
 
 | Role | Owns |
 |---|---|
 | Founder | the Premises; asked only for what only they can give |
 | CTO — Chief | **why**: what each project is for, and what would show it wrong |
-| Lead | **what**: the roadmap and specs |
+| Lead | **what**: the roadmap, specs and integration |
 | Engineer | **how**, knowing why well enough to notice a wrong spec |
 
-1. **Delegate down, report up.** The level above answers escalations, not steps, and hears only what changes a decision.
+1. **Delegate down, report up.** Escalate decisions, material results and blockers, not routine steps. Leads choose useful peer exchanges; workers message during work when it changes a peer’s next step.
 
 ## Authority
 
@@ -120,30 +126,31 @@ A role may be held by a person or an agent.
 ## Dispatch
 
 4. **One owner per deliverable, one coordinator per scope.** Delegate the objective, bar, budget and escalation conditions. Confirm handover acceptance in the receiving session.
-5. **Use supported provider tools** for hosts, projects and sessions. Isolate work, parallelize within capacity and preserve source and context for handover.
+5. **Use supported provider tools** for hosts, projects and sessions. Isolate work and parallelize within capacity. Handoffs name the working revision, latest verified result, next action and its check.
 6. **Load intended instructions.** The `fleet` skill covers operation; `./install.sh --check` verifies installation. Report unavailable capabilities.
-7. **Continue authorized work** through recoverable obstacles; escalate outside-scope decisions and keep independent work moving. Respect consumption limits. Timers may observe, never deliver unattended.
+7. **Continue authorized work** through recoverable obstacles; escalate outside-scope decisions and keep independent work moving. Respect consumption limits. Pause only at completion, a blocker that prevents useful work, an actual limit or founder direction. Name what would let work resume. Timers may observe, never deliver unattended.
 
 ## Delivery
 
 8. **Plan useful steps** with the Algorithm and cheapest capable model or person. Untangle inherited obstacles; set proportionate bounds and preserve original starts and limits.
-9. **Build and check:** use focused checks while building and the complete bar before landing. Unfinished work lands switched off. Resolve missed bounds without resetting them.
-10. **Review changed risk independently:** peer/verifier checks correctness and clarity; adversary/challenger tests failure modes. One reviewer independent of the builder and its descendants may cover both. Use approved providers; re-review only affected risks.
-11. **Land on main when ready.** Block concrete failures or needless complexity, with a reason; resolve or escalate disagreements. Cleared changes may share a bar run. Revert broken main first. Leave work tidy, preserving useful work and history.
+9. **Build and check:** run the relevant local build and tests while working, and meet the full bar before landing. Keep unfinished work off. Resolve missed bounds without resetting them.
+10. **Review changed risk independently:** peer/verifier checks correctness and clarity; adversary/challenger tests failure modes. One reviewer independent of the builder and its descendants may cover both. Use approved providers; recheck changed risks.
+11. **Land on main when ready.** Block concrete failures or needless complexity, with a reason; resolve or escalate disagreements. Cleared changes may share a bar run. Revert broken main first. Creators own teardown after landing or stopping, preserving valuable work and respecting deletion safeguards.
 12. **Release separately:** both review perspectives and founder approval where required. Distinguish local checks, publication and release; report verified outcomes.
 13. **Learn:** correct missed defects with catching checks; Self-improvement addresses causes.
 
 ## Records
 
-Keep resumable live state in `records/`, synced with the repo, and permanent evidence in Git; re-probe other facts at use. The `records` skill covers operation.
+Keep resumable state in `records/` and evidence in Git. Verify other facts at use. Follow `records`.
 
-14. **Keep three records:**
+14. **Keep records that have a reader:**
     1. **Work list (`records/WORK_LIST.md`):** work, ownership, handover and failed access. States are `next`, `in flight`, `blocked-on(<named>)` or `done`.
     2. **Approvals (`records/approvals/`):** binding founder approvals, including boxes and what each may run.
     3. **Planner (`planner.md`, in the synced vault):** the founder's co-written day; the founder's check-offs win.
-    4. **Project location:** resolve through current provider tools, not a record.
-15. Record material decisions and original starts in existing records. Re-derive settled state from history; do not append duplicates.
-16. Create no new record without a reader, pruner and ceiling.
+    4. **Roles:** document a recurring specialty only when useful: owner, handoff and link to its definition or guide.
+15. Resolve project locations through current provider tools, not a record.
+16. Record decisions and original starts once. Re-derive settled state from history.
+17. Create no new record without a reader, pruner and ceiling.
 
 ---
 
