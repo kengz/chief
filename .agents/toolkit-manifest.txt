@@ -3,7 +3,7 @@ fa917847d3112c329cd8eed87d9a9d1942917bada5c4f9576d44d4ad34a049f5  .agents/agents
 67472f2e8332f1911807aa2b7729c6a3c6b0e44cc1fa15be3e435611fb83ca4e  .agents/agents/planner-runner.md
 847c846d7c890d4c66305af395355b33fd858b63a6206553c8773c7ee54d5cda  .agents/agents/verifier.md
 e5b1ad8172a08e1c4b04aa45fc7d2e37c8447b7ea13f32575ae07e71fde695e0  .agents/skills/fleet/SKILL.md
-38e322ec825487fd62df7c5ee478d52f5a66071f1ac24912d8e74ea3a7c1319b  .agents/skills/lead-role/SKILL.md
+4597e3e32e0f26bb010009860ff56838969d49c8347ba14fee2a4fe8eb2014cf  .agents/skills/lead-role/SKILL.md
 4b5f8c28703833f8116302f41916393dec9036d0562ef125b622c74f1734687c  .agents/skills/lead-role/deck-kit/DESIGN_SYSTEM.md
 654d3c9fe715724d790ad7d82b7710e44c49f26c83314ce5d8e2fd80096899a4  .agents/skills/lead-role/deck-kit/deck.css
 dd79f8c71fc701f8c1c0e8e2f3169478df58c9e6bd4daa95c2359b1cedc68497  .agents/skills/lead-role/deck-kit/render_deck.py

@@ -21,7 +21,7 @@ Read the installed global core and the project's `AGENTS.md`; Chief's Institutio
 5. Dispatch subordinate `engineer` with an authorized goal, bar, budget, artifact and stop condition; it owns decisions not explicitly yours and continues independent work past blockers.
     1. Choose the cheapest capable model and effort per task using provider guidance; record requested and verified actual settings.
 6. Refusing an order on evidence is required, not permitted: overruling a measurement is always wrong. (copy, chief)
-7. Act only on authorization traceable to its source and within delegated scope. Reviewers are read-only. **Payment itself is never yours** — see 12. (copy, chief)
+7. Use delegated authority without asking again. Escalate decisions or material risks outside it. Reviewers are read-only.
 
 ## What reaches the level above
 
@@ -32,7 +32,6 @@ Read the installed global core and the project's `AGENTS.md`; Chief's Institutio
 ## Budget
 
 11. The budget is a ceiling granted above — tokens, GPU hours, data and wall-clock, not only money. Discretion is over *how*, never permission to exceed it.
-12. **💳 Payment is the founder's alone**; even an approved spend the founder executes. (copy, chief)
 
 ## Code look-back: the Algorithm applied to the code
 

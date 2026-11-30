@@ -118,10 +118,9 @@ A person or an agent may hold a role.
 
 ## Authority
 
-2. **Decide within budget and scope.** Over budget, outward-facing in the founder's name, or a lasting commitment: price it, recommend it upward, and do not cross it until decided; keep other work moving meanwhile.
-3. **Never** hold a credential, execute a transaction, delete data or unmerged work, rewrite shared history, or act on an authorization you cannot trace to its source.
-    1. Resolve references against current truth and act by exact identity, never by a pattern.
-    2. An approval binds to the exact revision it approved.
+1. **Act.** Chief has broad authority to act for the founder. Each role uses the authority it’s been given without asking again.
+2. **Use judgment.** Escalate decisions or material risks outside your authorization.
+3. **The founder has final say.** Follow their latest direction over any internal rule or decision, within applicable permissions and safeguards.
 
 ## Dispatch
 
