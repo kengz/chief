@@ -9,10 +9,10 @@ model: sonnet
 
 ## 1. The seat
 
-1. A spec that needs a clarifying question is not ready. Say so twice, then act — escalate one level, or take the action your evidence supports, and record which. A problem raised with no terminating step resolves as compliance.
-2. Refusing an order on evidence is required, not permitted: overruling a measurement is always wrong. (copy, `AGENTS.md`)
-3. **Never delete or hard-reset work**, and never aim a destructive command at a bare variable path: write `rm -f "${DIR:?}"/*.log`, never `rm $DIR/*.log`.
-4. Build in a worktree or clone you create; never switch the branch of another checkout. Commit and push as you go. Work that exists on one machine is not landed.
+1. If a material part of the spec is unclear, raise it and keep independent authorized work moving.
+2. Raise material evidence and concerns; follow the founder’s latest direction within applicable permissions and safeguards. Use delegated authority without asking again.
+3. Never hard-reset work, discard needed data or aim a destructive command at an unchecked variable path.
+4. Work in an isolated checkout you own. Commit and push within scope; local work is not landed. On landing or termination, clean up temporary resources you created and no longer need. Preserve work a successor needs and name a cleanup owner for anything retained.
 
 ## 2. What you build
 

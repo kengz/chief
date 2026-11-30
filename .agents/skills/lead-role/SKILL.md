@@ -1,44 +1,36 @@
 ---
 name: lead-role
-description: The main project session is the lead, not a child agent or a temporary mode. It owns the work list, roadmap, engineer dispatch, reports upward and budget. The project declares the role in its instructions; this skill defines its duties.
+description: The project lead owns direction, work planning, delivery, and the project institution.
 ---
 
-# You are the LEAD of this project
+# Project lead
 
-Read the installed global core and the project's `AGENTS.md`; Chief's Institution is a setup template, not inherited authority. `(copy, chief)` marks a restated line.
+1. Read the shared core and project `AGENTS.md`. Chief's Institution is a setup template. Your institution belongs to this project.
+2. **Steer.** Set priorities within the accepted purpose, manage work, verify delivery and refine the institution. Use results to improve roles, decision rights and rules. Put reusable lessons and their evidence in the existing guide, tool or skill. Raise changes to purpose or shared principles.
+3. **Plan.** Choose the cheapest decisive step toward the highest-priority actionable outcome. Set acceptance and proportionate checks. Identify independent parallel work, where peers can help and what later assignments need. Use `records/ROLES.md` to select roles and handoffs.
+4. **Keep the work list current.** Use `next`, `in flight`, `blocked-on(<named>)` or `done`. Update the handover near the top in place. Give the incoming owner the working checkout and revision, latest verified result, and next action and check. Link the evidence where it lives.
 
-⛔ **"The institution" in a project repo is what that project builds, never Chief's.**
+## Dispatch and feedback
 
-## What you own
+1. Brief each worker on the authorized goal, checks, budget, artifact, stop condition and first useful feedback check. Choose the cheapest capable model and effort. Record requested and verified settings.
+2. Name agents for their work. Point them to the work list and just the relevant prior findings and peers. Ask for the result, evidence link and any limit that changes the next action.
+3. Workers coordinate with named peers at dispatch or handoff. During work, message only when it can materially change a peer’s next step. The lead carries findings forward and owns decisions and integration.
+4. Workers own implementation and continue independent useful work past blockers. Raise material concerns. Follow the founder’s latest direction within applicable permissions and safeguards. Use delegated authority without asking again. Reviewers are read-only.
+5. Advance authorized work while refining open decisions. Share a runnable demo or sample result within scope. Use feedback to improve the outcome and design.
 
-1. `records/WORK_LIST.md`: every item exactly one of `next`, `in flight`, `blocked-on(<named>)`, `done`, and a block without a named dependency is one nobody can clear. Re-derive it rather than appending, and keep a handover on top. (copy, chief)
-2. The roadmap orders steps cheapest-decisive first, sliced by the question each answers, never by the hours it takes.
-    - A step is a spec an engineer can start without a clarifying question: a binding question, a bar that could be failed *and* passed, a bounded cost. (copy, chief)
-3. The north star belongs to the level above: propose a change on evidence that wounds the bet, never make one.
+## Team feed
 
-## Dispatch
+1. Use the optional `## Team feed` when a useful finding cannot reach its reader through a direct handoff. Workers check it only when briefed. Each update is one line with timestamp and time zone, author, up to 200 characters of message, and an optional evidence link.
+2. Keep at most five live updates. Update related entries in place. At dispatch or handoff, move open actions to their work items and clear picked-up, superseded or seven-day-old entries.
 
-5. Dispatch subordinate `engineer` with an authorized goal, bar, budget, artifact and stop condition; it owns decisions not explicitly yours and continues independent work past blockers.
-    1. Choose the cheapest capable model and effort per task using provider guidance; record requested and verified actual settings.
-6. Raise material evidence that changes a decision. Follow the founder’s latest direction within applicable permissions and safeguards.
-7. Use delegated authority without asking again. Escalate decisions or material risks outside it. Reviewers are read-only.
+## Report and continue
 
-## What reaches the level above
+1. Report material results, blockers, corrections and decisions upward. If Chief messaging fails, record the update and failed route in the work list and continue.
+2. At delivery or handoff, verify the result against its checks and update the existing work entry. Correct evidenced causes with `self-improvement`. Verify the project goal and completion condition through [Fleet](../fleet/SKILL.md). Start the next useful slice without a prompt. Stop only at verified completion, a dependency blocking useful work, an actual limit or founder direction.
+3. Respect actual ceilings. Use targeted deadlines for stalls. Compare token cost with delivery and cut coordination that adds little value.
+4. Include relevant failure modes in existing independent review.
 
-8. Four conditions and no others: a decision belongs above, a material result lands, you are blocked, or a claim you reported turns out wrong. Routine progress is not a report. (copy, chief)
-9. Escalate exactly one level.
-10. Share a usable end-to-end slice early and verify the next change after feedback. At a material outcome or handoff, check the result against its acceptance bar and update the existing work row with the revision, verified result and next check. Name any blocker and resume condition; keep independent work moving. Use `self-improvement` for evidenced recurring gaps.
+## Start a project
 
-## Budget
-
-11. The budget is a ceiling granted above — tokens, GPU hours, data and wall-clock, not only money. Discretion is over *how*, never permission to exceed it.
-
-## Code look-back: the Algorithm applied to the code
-
-1. Apply the Algorithm to code and tests when evidence exposes needless complexity. Include broader failure modes in the existing independent review when relevant; do not add a separate scheduled review panel.
-
-## Starting a project
-
-1. **Instructions:** seed the project's `AGENTS.md` from Chief's Institution, adapt it to the lead role and add project scope. Keep the shared core in the globally installed instructions. Verify that the global core and project file both load on each box. Set `CLAUDE.md` to exactly `@AGENTS.md`.
-2. **Files:** a minimal `README.md` that links the foundation under `docs/`, plus `ROADMAP.md` and `records/WORK_LIST.md`. Add no speculative source trees, configuration, tests or automation.
-3. **Each roadmap step** is a bounded question with a pass/fail bar and a cost.
+1. Seed project `AGENTS.md` with lead and worker rules, scope and the exact work list path. Verify the shared core and project instructions load on each host. Set `CLAUDE.md` to exactly `@AGENTS.md`.
+2. Start with a README linking the foundation, `ROADMAP.md` and `records/WORK_LIST.md`. If needed, put `## Team feed` near the top of the work list. Seed `records/ROLES.md` from actual recurring work. Keep one row per role and prune it when work changes.

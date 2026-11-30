@@ -10,16 +10,16 @@ updated: 1970-01-01T00:00:00+00:00
 _Nothing scheduled._
 
 ### Inbox
-_Inbox clear._
+_No triage entries._
 
 ### Intel
 _Today's reads land here from the daily brief._
 
 ## Focus
-- _What you are working on; add your own._
+Add only actionable work here. Preserve the founder’s dates and check-offs.
 
 ## Backlog
-- _Things to get to, not yet started._
+Keep intentional work here until it is ready to start.
 
 ## Projects
 _One status line per active project, refreshed by the daily brief._

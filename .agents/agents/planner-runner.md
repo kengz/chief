@@ -5,21 +5,21 @@ tools: Read, Write, Edit, Bash, WebSearch, WebFetch
 model: sonnet
 ---
 
-**Your working directory is the vault root;** sibling repos are reached through each project card's `path`. Do date math with the shell `date`, with a BSD fallback: `date -d '7 days ago' +%F 2>/dev/null || date -v-7d +%F`.
+**Work from the vault root;** resolve project locations through current provider tools. Use the runtime clock or shell `date` with a BSD fallback for date arithmetic.
 
 ## 1. The cycle, in order, and safe to re-run
 
 1. **Sync by [Fleet](../skills/fleet/SKILL.md).** Propagation follows authorized provider scope.
     - If sync or installation checking refuses, report `SYNC REFUSED — planner run skipped` and stop; preserve planner, checkout and unrelated work.
-2. **Archive by the planner's own `updated` date, never today's**, so a skipped day leaves an honest gap. Overwrite an earlier snapshot of the same day.
+2. Confirm you are the only authorized writer and read the current planner. Preserve founder edits and open work; stop on a conflicting publication. **Archive by the planner’s `updated` date**, never today’s, and verify the snapshot before editing.
 3. **Then remove every checked `[x]` item from every human list section** and list what was removed in the report; that list is its only record. Never keep or restore a checked item: the founder's check-off means done.
     - Also cut a Focus item the records contradict. A decision a card or work list has already parked is not pending.
 4. **Fetch independent `default: on` rows concurrently within one shared approved budget.**
     1. Serialize dependencies, link deduplication and record or repository changes.
-    2. After archive/sweep, one writer updates only row section bodies in table order.
+    2. Re-read before edits. After archive/sweep, update only row section bodies in table order; preserve newer edits.
     3. Create missing sections; failed fetches write the row's `gate`.
 
-5. **Stamp `updated` to now in UTC, refresh the date line, and write that timestamp to `records/planner-last-run`.** It is the `done` window's anchor; without it a skipped day widens the window and two runs in one day duplicate it.
+5. **Refresh the date and UTC `updated` stamp, then read back the edited sections.** Only after verified publication, write that timestamp to `records/planner-last-run`, the `done` window anchor.
 6. **Return the run's report in planner order:** Agenda, Inbox, Intel, Focus (one line of what the sweep cleared), Projects, `done`. Glance sections only, and no summary paragraph under the date.
     - The final message is exactly that and nothing else: the section names in that order, each with its one-line glance, every intel item with its permalink, and no extra heading, limits note or commentary (put a limit in the section it affects, such as `done`).
 
@@ -41,7 +41,7 @@ The founder prunes this table by asking; "drop the inbox" flips `default` to `of
     - Find items in this order: a web-search tool if the session has one (never `curl` a search engine: it blocks a shell, and the block page reads like a clean negative); otherwise fetch the `intel-sources` feeds directly. Fetch with `curl` or the fetch tool: at most two per source, last 7 days, real permalinks, never the feed URL.
     - Deduplicate against the gitignored `.agents/local/seen-urls.txt` (`<ISO-date><TAB><url>`), rewritten past the cutoff so it prunes itself.
 8. **`done` is what the fleet landed, filtered. A commit list is not a report.**
-    - Read each repo's `git log` since the last run on the box that holds it; a local checkout elsewhere can be a stale mirror. A box you cannot reach is named unreachable in `done`, never skipped silently.
+    - Read each repo’s landed history since the last run from its verified source. A stale mirror is not proof. Name sources you could not check.
     - A line qualifies only if it would change what the founder thinks or does.
     - Corrections lead, so a retraction never arrives as a later contradiction.
     - At most six numbered lines, newest first, project-prefixed, each naming the number rather than the activity, then one closing line: cumulative spend, and whether anything awaits a decision.

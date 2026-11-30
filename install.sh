@@ -13,7 +13,7 @@
 # 4. ~/.claude/PRINCIPLES.md and the Codex global are generated from AGENTS.md.
 # 5. The push guard (.githooks) is wired by setting core.hooksPath.
 # 6. Each instruction file stays under its word ceiling in .agents/rule-budget.
-# Self-improvement is guidance; installation retires dead managed hooks without adding new ones.
+# Self-improvement is guidance. Diagnose retired hook targets before changing installed files.
 
 set -uo pipefail
 
@@ -111,23 +111,6 @@ codex_agent() {
          END {print "\"\"\""}' "$1"
 }
 
-# Box-local files moved from .claude/ to .agents/local/ (neutral to both providers): moved only where the new name is absent, never overwritten.
-migrate_local() {
-    local f
-    for f in intel-sources.md seen-urls.txt secrets.env; do
-        [ -e "$ROOT/.claude/$f" ] || continue
-        [ ! -e "$ROOT/.agents/local/$f" ] || { echo "NOTE: .claude/$f and .agents/local/$f both exist; keeping both, merge by hand"; continue; }
-        mkdir -p "$ROOT/.agents/local" && mv "$ROOT/.claude/$f" "$ROOT/.agents/local/$f" && echo "moved .claude/$f to .agents/local/$f"
-    done
-}
-
-# The marker and backup were named for "the institution"; each moves once, only where the new name is absent. This runs before
-# preserve, which reads the marker: a missed move would read as a first install and set our skills aside.
-migrate_names() {
-    [ ! -e "$DEST/.institution-installed" ] || [ -e "$MARKER" ] || mv "$DEST/.institution-installed" "$MARKER"
-    [ ! -e "$DEST/.institution-backup" ] || [ -e "$BACKUP" ] || mv "$DEST/.institution-backup" "$BACKUP"
-}
-
 # rsync --files-from never deletes, so a file renamed or removed in the repo would stay installed (and load): remove every
 # installed file of a skill that the repo no longer tracks. Only files under a skill we ship, only ones git does not list.
 prune() {  # <installed skill dir> <tracked list>
@@ -140,8 +123,6 @@ prune() {  # <installed skill dir> <tracked list>
 }
 
 install_files() {
-    migrate_local
-    mkdir -p "$DEST" && migrate_names
     mkdir -p "$DEST/skills" "$DEST/agents" "$CODEX_SKILLS" "$CODEX_AGENTS" || return 1
     local path tracked_list
     tracked_list=$(mktemp) || return 1
@@ -285,58 +266,91 @@ wire_hooks() {
     fi
 }
 
-# Remove dead command hooks pointing into our managed skill directories; preserve unrelated hooks.
-# No new hook or provider trust setting is installed.
-prune_dead_hooks() {
-    python3 - "$DEST/settings.json" "${CODEX_HOOKS:-$HOME/.codex/hooks.json}" "$DEST/skills" "$CODEX_SKILLS" "${1-}" "$ROOT" <<'PYHOOK'
-import json,os,shlex,stat,subprocess,sys,tempfile
-files,roots,mode,repo=sys.argv[1:3],sys.argv[3:5],sys.argv[5],sys.argv[6]
-# Git proves which paths this toolkit owned; shared skill roots alone prove nothing.
-history=set(subprocess.check_output(['git','-C',repo,'log','--format=','--name-only','--','.agents/skills','.claude/skills'],text=True).splitlines())
-current=set(subprocess.check_output(['git','-C',repo,'ls-files','--','.agents/skills','.claude/skills'],text=True).splitlines())
-retired=history-current
+# Shell hooks can reach a file through a variable, alias, or another script. When
+# files would be retired, stop if any hook exists rather than guessing its target.
+# Also report direct references to files that were retired by an earlier install.
+check_hook_targets() {
+    python3 - "$DEST/settings.json" "${CODEX_HOOKS:-$HOME/.codex/hooks.json}" "$DEST/skills" "$CODEX_SKILLS" "$ROOT" "$(retired_skills)" "$(retired_agents)" "$DEST" "$CODEX_AGENTS" <<'PYHOOK'
+import json, os, shlex, subprocess, sys
+files, roots, repo, retired_dirs, retired_agents = sys.argv[1:3], sys.argv[3:5], sys.argv[5], sys.argv[6].splitlines(), sys.argv[7].splitlines()
+dest, codex_agents = sys.argv[8:10]
+def git(*args):
+    return subprocess.check_output(['git', '-C', repo, *args], text=True).splitlines()
+prefixes = ('.agents/skills/', '.claude/skills/')
+history = git('log', '--format=', '--name-only', '--', *prefixes)
+current = git('ls-files', '--', '.agents/skills')
+shipped = {p[len(prefixes[0]):] for p in current if p.startswith(prefixes[0])}
+retired = {p[len(prefix):] for p in history for prefix in prefixes if p.startswith(prefix)} - shipped
+targets = {os.path.join(root, p) for root in roots for p in retired}
+removing = set(retired_dirs)
+for name in retired_agents:
+    for path in (os.path.join(dest, 'agents', name+'.md'), os.path.join(codex_agents, name+'.toml')):
+        if os.path.lexists(path): removing.add(path)
+if not os.path.isfile(os.path.join(dest, '.toolkit-installed')):
+    names = [(os.path.join('skills', p.split('/')[0])) for p in shipped]
+    names += [os.path.join('agents', os.path.basename(p)) for p in git('ls-files', '--', '.agents/agents')]
+    for name in names:
+        path = os.path.join(dest, name)
+        backup = os.path.join(dest, '.toolkit-backup', name)
+        if os.path.exists(path) and not os.path.exists(backup): removing.add(path)
+for root in roots:
+    for skill in {p.split('/')[0] for p in shipped}:
+        for directory, _, names in os.walk(os.path.join(root, skill)):
+            for name in names:
+                path = os.path.join(directory, name)
+                if os.path.relpath(path, root) not in shipped:
+                    targets.add(path)
+                    removing.add(path)
+for root in retired_dirs:
+    for directory, _, names in os.walk(root):
+        targets.update(os.path.join(directory, name) for name in names)
+targets |= {os.path.realpath(path) for path in targets}
+def variants(command):
+    # Also inspect shell-quoted words and commands passed to sh -c.
+    pending = [command]
+    for _ in range(3):
+        more = []
+        for text in pending:
+            expanded = os.path.expanduser(os.path.expandvars(text))
+            yield expanded
+            try: more.extend(shlex.split(expanded))
+            except ValueError: pass
+        pending = more
+conflicts = []
+hook_files = set()
 for file in files:
-    file=os.path.realpath(file)
     try:
-        with open(file) as f: data=json.load(f)
+        with open(file) as f: data = json.load(f)
     except FileNotFoundError: continue
-    hooks=data.get('hooks',{})
-    changed=False
+    except (OSError, ValueError) as e: sys.exit('HOOKS NOT CHECKED: '+file+': '+str(e))
+    if not isinstance(data, dict): sys.exit('HOOKS NOT CHECKED: '+file+': expected an object')
+    hooks = data.get('hooks', {})
+    if not isinstance(hooks, dict): sys.exit('HOOKS NOT CHECKED: '+file+': hooks is not an object')
     for groups in hooks.values():
-        if not isinstance(groups,list): continue
+        if not isinstance(groups, list): sys.exit('HOOKS NOT CHECKED: '+file+': hook groups are not a list')
         for group in groups:
-            if not isinstance(group,dict): continue
-            kept=[]
-            for hook in group.get('hooks',[]):
-                try: words=shlex.split(str(hook.get('command','')))
-                except ValueError: words=[]
-                script=words[0] if len(words)==1 else ''
-                if len(words)==2 and os.path.basename(words[0]) in ('bash','sh','python3'):
-                    script=words[1]
-                owned=False
-                if os.path.isabs(script):
-                    for root in roots:
-                        root=os.path.realpath(root); target=os.path.realpath(script)
-                        if os.path.commonpath((root,target))!=root: continue
-                        rel=os.path.relpath(target,root)
-                        owned=any(prefix+rel in retired for prefix in ('.agents/skills/','.claude/skills/'))
-                        if owned: break
-                dead=hook.get('type')=='command' and owned and not os.path.exists(script)
-                if dead: changed=True
-                else: kept.append(hook)
-            if 'hooks' in group: group['hooks']=kept
-        groups[:]=[g for g in groups if not isinstance(g,dict) or g.get('hooks') or 'hooks' not in g]
-    if not changed: continue
-    if mode=='--check': sys.exit('DEAD MANAGED HOOK: '+file+'; install to remove it')
-    permissions=stat.S_IMODE(os.stat(file).st_mode)
-    fd,tmp=tempfile.mkstemp(prefix='.chief-hooks-',dir=os.path.dirname(file))
-    try:
-        os.fchmod(fd,permissions)
-        with os.fdopen(fd,'w') as f: json.dump(data,f,indent=2); f.flush(); os.fsync(f.fileno())
-        os.replace(tmp,file)
-    finally:
-        if os.path.exists(tmp): os.unlink(tmp)
-    print('removed dead owned hooks from '+file)
+            if not isinstance(group, dict): sys.exit('HOOKS NOT CHECKED: '+file+': hook group is not an object')
+            entries = group.get('hooks', [group])
+            if not isinstance(entries, list): sys.exit('HOOKS NOT CHECKED: '+file+': hooks are not a list')
+            if entries: hook_files.add(file)
+            for hook in entries:
+                if not isinstance(hook, dict) or hook.get('type') != 'command': continue
+                command = hook.get('command', '')
+                if not isinstance(command, str): continue
+                parts = list(variants(command))
+                for target in targets:
+                    if any(target in part for part in parts):
+                        conflicts.append((file, target))
+for file, target in sorted(set(conflicts)):
+    print('HOOK TARGET RETIRED: '+file+' references '+target)
+if removing and hook_files:
+    for file in sorted(hook_files):
+        print('HOOKS PRESENT: '+file)
+    for path in sorted(removing):
+        print('INSTALL WOULD MOVE OR REMOVE: '+path)
+    sys.exit('Installation stopped before changes. Hooks may refer to these paths indirectly. Review the hooks and planned changes before retrying.')
+if conflicts:
+    sys.exit('Installation stopped before changes. Review and update the named hook to use a supported target, or remove it, then retry.')
 PYHOOK
 }
 
@@ -403,14 +417,13 @@ prerequisites || exit 1
 [ "${1-}" = "--write-manifest" ] && { write_manifest; exit $?; }
 check_repo || exit 1
 check_rule_budget || exit 1
+check_hook_targets || exit 1
 [ "${1-}" = "--check" ] || { install_files && install_globals; } || { echo "install failed — nothing verified"; exit 1; }
 # Wiring the guard comes before verifying: an unrelated drift must not leave it unwired or hide that it is off.
 wire_hooks "${1-}"; wired=$?
 push_ready; ready=$?
-prune_dead_hooks "${1-}"; pruned=$?
 [ "$wired" = 0 ] && [ "$ready" = 0 ] || exit 1
 verify_install || exit 1
 verify_globals || exit 1
-[ "$pruned" = 0 ] || exit 1   # last, so its failure never hides the other reports
 # Explicit exit: a trailing false `[ ]` test would otherwise become the script's status.
 exit 0

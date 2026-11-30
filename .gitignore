@@ -8,6 +8,10 @@
 !/CLAUDE.md
 !/LICENSE
 !/README.md
+!/guides/
+/guides/*
+!/guides/project-adapter.md
+!/guides/workspace.md
 !/install.sh
 !/records/
 !/planner.md

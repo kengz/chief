@@ -12,6 +12,7 @@ description: Chief's records — where each lives under records/, the work list,
 | work list | [`records/WORK_LIST.md`](../../../records/WORK_LIST.md) |
 | approvals | [`records/approvals/`](../../../records/approvals/): `boxes.md` and the live approvals |
 | planner | `planner.md`, in the vault |
+| roles | [`records/ROLES.md`](../../../records/ROLES.md), one entry per recurring specialty |
 
 Per-record details:
 
@@ -26,10 +27,10 @@ Per-record details:
 
 1. **Never run it as a `/goal`:** a recurring chore must not take over the session's stop condition.
 2. Launch it in the background, do not block, and relay it in the runner's order, glance sections only.
-3. Act on intel, never relay it: dispatch what is material to the project it touches, in this turn.
-4. Checked `[x]` items are removed from the planner and echoed in the report, never kept. If the sweep collides with the founder's own check-off, the check stands (the item is cleared, not restored). Bump the frontmatter `updated` stamp in one atomic edit and let it re-upload.
+3. Route material intel to its project only within authorization. Escalate outside-scope decisions.
+4. Use one authorized writer. Preserve founder edits, open work and milestones. Archive before clearing checked `[x]` items, never restore a check-off, and read back the publication before advancing its timestamp.
 5. **A project card shows landings by slice:** each roadmap slice, ticked with its landing date only when the whole slice is on main, ticked in the same step as reading that landing, an open one with a few words of state. Follow-ons, fixes, cleanups, hashes and measures stay in the work list.
 
 ## Meters
 
-1. Consumption is `claude -p "/usage"`.
+1. Read consumption using the provider’s supported tools. Unavailable usage is unknown, not zero.
