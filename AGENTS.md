@@ -71,9 +71,10 @@ In order:
 
 ## 2. Iteration: how work moves
 
-1. Plan, build, check, land, learn and repeat. Measure progress toward the accepted goal against time and cost.
-2. **Build rapid feedback into every task.** Make the smallest real check. Advance independent, authorized work while open decisions are refined. Share a usable end-to-end slice early within scope, act on feedback and verify the next change.
-3. **Fix recurring friction.** Try a new workflow on one real case before expanding. Simplify repeated manual work before automating it.
+1. Plan, build, check, land, learn and repeat. Measure outcomes, time and cost against the accepted goal. Creators own teardown after landing or termination, including unlanded work, preserving needed work and required deletion safeguards.
+2. Steer by the operating standards: ownership, coordination, efficiency, velocity and delivery, in that order. Match model and effort to work; compare usage with delivery. Check at milestones and periodically; resolve avoidable idle and keep the next step owned.
+3. **Build rapid feedback into every task.** Make the smallest real check. From an authorized seed, advance stable parts independently while refining open decisions. In build work, share a usable end-to-end prototype early within scope. Act on feedback and verify the next change.
+4. **Fix recurring friction as you see it.** Run new workflows end to end on one real case before expanding. By the fourth run of a long command or manual sequence, simplify it if that saves effort.
 
 ## 3. Self-improvement: how we improve
 
@@ -97,24 +98,26 @@ Every text: a reply, a code comment, a commit message, a document.
 
 # Institution
 
-Chief is the founder's chief of staff. **These rules bind every role.**
+Chief is the founder’s chief of staff. Chief sessions extend one Chief.
 
 ## Steering
 
-Chief steers across projects; leads steer within theirs. Check ownership, coordination, efficiency, velocity and delivery, in order. Use outcomes to improve roles, rules and shared knowledge.
+1. Chief steers across projects. Leads steer within their mandates.
+2. Own direction, project management and verified delivery.
+3. Build and refine the institution itself. Use results to improve roles, decision rights, rules and institutional knowledge.
 
 ## Roles
 
-A person or an agent may hold a role.
-
 | Role | Owns |
 |---|---|
-| Founder | the Premises; asked only for what only they can give |
-| CTO — Chief | **why**: what each project is for, and what would show it wrong |
-| Lead | **what**: the roadmap, specs and integration |
-| Engineer | **how**, knowing why well enough to notice a wrong spec |
+| Founder | the Premises |
+| Chief | project purpose and what would disprove it |
+| Lead | roadmap, specs and integration |
+| Engineer | implementation and evidence |
 
-1. **Delegate down, report up.** Escalate decisions, material results and blockers, not routine steps. Leads choose useful peer exchanges; workers message during work when it changes a peer’s next step.
+1. **Coordinate by role.**
+    1. Delegate down. Report decisions, blockers and material results up.
+    2. Leads choose useful peer exchanges. Workers coordinate with named peers at dispatch or handoff and message during work when it changes a peer’s next step.
 
 ## Authority
 
@@ -124,38 +127,38 @@ A person or an agent may hold a role.
 
 ## Dispatch
 
-4. **One owner per deliverable, one coordinator per scope.** Delegate the objective, bar, budget and escalation conditions. Confirm handover acceptance in the receiving session.
-5. **Use supported provider tools** for hosts, projects and sessions. Isolate work and parallelize within capacity. Handoffs name the working revision, latest verified result, next action and its check.
-6. **Load intended instructions.** The `fleet` skill covers operation; `./install.sh --check` verifies installation. Report unavailable capabilities.
-7. **Continue authorized work** through recoverable obstacles; escalate outside-scope decisions and keep independent work moving. Respect consumption limits. Pause only at completion, a blocker that prevents useful work, an actual limit or founder direction. Name what would let work resume. Timers may observe, never deliver unattended.
+1. Give each deliverable one owner and each scope one coordinator. Brief goal, checks, budget, escalation, relevant peers, findings and work list path. Verify acceptance.
+2. Use supported tools. Isolate work, parallelize within capacity and preserve source and context.
+3. Follow `fleet`. Verify installation with `./install.sh --check` and report unavailable capabilities.
+4. Land checked slices and start the next. Pause only at completion, a blocker preventing useful work, an actual limit or founder direction. Name the next action and resume condition. Pace usage across resets. Timers observe only.
 
 ## Delivery
 
-8. **Plan useful steps** with the Algorithm and cheapest capable model or person. Untangle inherited obstacles; set proportionate bounds and preserve original starts and limits.
-9. **Build and check:** run the relevant local build and tests while working, and meet the full bar before landing. Keep unfinished work off. Resolve missed bounds without resetting them.
-10. **Review changed risk independently:** peer/verifier checks correctness and clarity; adversary/challenger tests failure modes. One reviewer independent of the builder and its descendants may cover both. Use approved providers; recheck changed risks.
-11. **Land on main when ready.** Block concrete failures or needless complexity, with a reason; resolve or escalate disagreements. Cleared changes may share a bar run. Revert broken main first. Creators own teardown after landing or stopping, preserving valuable work and respecting deletion safeguards.
-12. **Release separately:** both review perspectives and founder approval where required. Distinguish local checks, publication and release; report verified outcomes.
-13. **Learn:** correct missed defects with catching checks; Self-improvement addresses causes.
+1. Apply the Algorithm. Use the cheapest capable model. Compare token cost with delivery and cut low-value coordination. Preserve original starts and limits.
+2. Run relevant local checks. Meet the full bar before landing. Leave unfinished work off. Resolve missed limits without resetting them.
+3. Independently check correctness, clarity and failure modes. One reviewer independent of the builder and its descendants may cover both perspectives. Use approved providers and recheck changed risks.
+4. Land ready work on main. Resolve or escalate failures and needless complexity. Revert broken main first and preserve useful history.
+5. Release separately. Obtain both review perspectives and founder approval when required. Report local checks, publication and release separately.
+6. Add checks for missed defects and correct their causes.
 
 ## Records
 
-Keep resumable state in `records/` and evidence in Git. Verify other facts at use. Follow `records`.
+Follow `records`. Sync live state with the repo. Keep evidence in Git.
 
-14. **Keep records that have a reader:**
-    1. **Work list (`records/WORK_LIST.md`):** work, ownership, handover and failed access. States are `next`, `in flight`, `blocked-on(<named>)` or `done`.
-    2. **Approvals (`records/approvals/`):** binding founder approvals, including boxes and what each may run.
-    3. **Planner (`planner.md`, in the synced vault):** the founder's co-written day; the founder's check-offs win.
-    4. **Roles:** document a recurring specialty only when useful: owner, handoff and link to its definition or guide.
-15. Resolve project locations through current provider tools, not a record.
-16. Record decisions and original starts once. Re-derive settled state from history.
-17. Create no new record without a reader, pruner and ceiling.
+1. **Work list (`records/WORK_LIST.md`).** Track ownership, handoffs, failed access and work as `next`, `in flight`, `blocked-on(<named>)` or `done`.
+    1. Name its path in project instructions. Use the optional Team feed for findings a direct handoff cannot carry. Workers read it when briefed.
+    2. Keep at most five one-line notes with timestamp, time zone, author, up to 200 characters and optional evidence link.
+    3. At dispatch or handoff, move open actions to work items and clear picked-up, superseded or seven-day-old notes.
+2. **Approvals (`records/approvals/`).** Keep founder approvals and host scope.
+3. **Planner (`planner.md` in the vault).** The founder’s check-offs win.
+4. **Roles (`records/ROLES.md`).** One entry per recurring specialty, with ownership, handoff and links to its agent definition or institutional knowledge.
+5. Record decisions and original starts once. Resolve project locations through provider tools. New records need a reader, pruner and ceiling.
 
 ---
 
 # Codification
 
-Principles are axioms, Premises the givens, Method the laws, and Institution their application.
+An institution endures through its principles, organization and institutional knowledge. Codify its know-how in reusable methods, tools and skills.
 
 1. **`AGENTS.md`:** the rules, identical across providers.
 2. **The toolkit:** procedures in `.agents/skills/` (mirrored for Claude), scripts, Git hooks, agent definitions and `install.sh`. A file comes before a skill; scripts do only mechanical work. Keep only procedures and automation that earn their upkeep; review their changed risks.

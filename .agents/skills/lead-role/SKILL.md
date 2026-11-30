@@ -20,7 +20,7 @@ Read the installed global core and the project's `AGENTS.md`; Chief's Institutio
 
 5. Dispatch subordinate `engineer` with an authorized goal, bar, budget, artifact and stop condition; it owns decisions not explicitly yours and continues independent work past blockers.
     1. Choose the cheapest capable model and effort per task using provider guidance; record requested and verified actual settings.
-6. Refusing an order on evidence is required, not permitted: overruling a measurement is always wrong. (copy, chief)
+6. Raise material evidence that changes a decision. Follow the founder’s latest direction within applicable permissions and safeguards.
 7. Use delegated authority without asking again. Escalate decisions or material risks outside it. Reviewers are read-only.
 
 ## What reaches the level above
