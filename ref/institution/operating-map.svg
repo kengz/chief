@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="652" viewBox="0 0 1160 652" role="img" aria-labelledby="title description">
+  <title id="title">Data Dashboard operating map</title>
+  <desc id="description">The mandate guides product, data, engineering, and delivery. Data engineering hands a validated CSV dataset to backend. Backend hands filtered counts to frontend. An independent reviewer checks the browser result before release and support. Verification and recovery evidence go to the work list and inform the agent lead’s next decision. Studio opens that evidence and permitted actions. The product dashboard is the frontend, separate from Studio.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#37627a"/>
+    </marker>
+    <marker id="feedback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#745322"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #162936; }
+      .title { font-size: 30px; font-weight: 720; }
+      .heading { font-size: 20px; font-weight: 700; }
+      .body { font-size: 16px; fill: #344d5b; }
+      .label { font-size: 15px; font-weight: 700; letter-spacing: 1px; fill: #36566a; }
+      .box { fill: #fff; stroke: #9eb3bf; stroke-width: 1.5; }
+      .area { fill: #ebf2f6; stroke: #9eb3bf; stroke-width: 1.5; }
+      .edge { fill: none; stroke: #37627a; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .arrow { marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1158" height="650" rx="18" fill="#f7fafb" stroke="#bfced6" stroke-width="2"/>
+  <text class="title" x="36" y="46">Data Dashboard operating map</text>
+
+  <path class="edge arrow" d="M555 120H598"/>
+  <path class="edge" d="M295 156V187H992 M164 187H295"/>
+  <path class="edge arrow" d="M164 187V207"/>
+  <path class="edge arrow" d="M440 187V207"/>
+  <path class="edge arrow" d="M716 187V207"/>
+  <path class="edge arrow" d="M992 187V207"/>
+  <path class="edge arrow" d="M242 356H255"/>
+  <path class="edge arrow" d="M463 356H476"/>
+  <path class="edge arrow" d="M684 356H697"/>
+  <path class="edge arrow" d="M905 356H918"/>
+  <path class="edge arrow" d="M802 416V490"/>
+  <path class="edge arrow" d="M1023 416V490"/>
+  <path class="edge arrow" d="M537 550H580"/>
+  <path class="edge" d="M582 577H539" marker-end="url(#arrow)"/>
+  <path d="M1124 548H1142V119H1126" fill="none" stroke="#745322" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#feedback)"/>
+
+  <g>
+    <rect class="box" x="36" y="81" width="518" height="76" rx="10"/>
+    <text class="heading" x="54" y="112">Mandate</text>
+    <text class="body" x="54" y="139">Make approved data usable as reliable, filtered summaries.</text>
+    <rect x="602" y="81" width="522" height="76" rx="10" fill="#f8efdf" stroke="#b99b69" stroke-width="1.5"/>
+    <text class="heading" x="620" y="112">Agent lead · steering</text>
+    <text class="body" x="620" y="139">Review evidence, then continue, change, stop or reassign work.</text>
+  </g>
+
+  <text class="label" x="36" y="181">AREAS AND FUNCTIONS</text>
+  <g>
+    <rect class="area" x="36" y="211" width="257" height="60" rx="8"/>
+    <text class="heading" x="50" y="236">Product and research</text>
+    <text class="body" x="50" y="258">User needs and checks</text>
+    <rect class="area" x="312" y="211" width="257" height="60" rx="8"/>
+    <text class="heading" x="326" y="236">Data</text>
+    <text class="body" x="326" y="258">Permission, intake and quality</text>
+    <rect class="area" x="588" y="211" width="257" height="60" rx="8"/>
+    <text class="heading" x="602" y="236">Engineering</text>
+    <text class="body" x="602" y="258">API and browser delivery</text>
+    <rect class="area" x="864" y="211" width="260" height="60" rx="8"/>
+    <text class="heading" x="878" y="236">Delivery and support</text>
+    <text class="body" x="878" y="258">Review, release and recovery</text>
+  </g>
+
+  <text class="label" x="36" y="300">OWNED WORKFLOW · CSV TO BROWSER</text>
+  <text class="body" x="432" y="300">One slice across the areas above</text>
+  <g>
+    <rect class="box" x="36" y="315" width="206" height="101" rx="8"/>
+    <text class="heading" x="48" y="342">Validate intake</text>
+    <text class="body" x="48" y="367">Data engineering</text>
+    <text class="body" x="48" y="392">Pass dataset version</text>
+    <rect class="box" x="257" y="315" width="206" height="101" rx="8"/>
+    <text class="heading" x="269" y="342">Serve summaries</text>
+    <text class="body" x="269" y="367">Backend</text>
+    <text class="body" x="269" y="392">Pass filtered counts</text>
+    <rect class="box" x="478" y="315" width="206" height="101" rx="8"/>
+    <text class="heading" x="490" y="342">Show the trend</text>
+    <text class="body" x="490" y="367">Frontend</text>
+    <text class="body" x="490" y="392">Product dashboard</text>
+    <rect class="box" x="699" y="315" width="206" height="101" rx="8"/>
+    <text class="heading" x="711" y="342">Verify the slice</text>
+    <text class="body" x="711" y="367">Independent reviewer</text>
+    <text class="body" x="711" y="392">Check counts and retry</text>
+    <rect class="box" x="920" y="315" width="204" height="101" rx="8"/>
+    <text class="heading" x="932" y="342">Release &amp; support</text>
+    <text class="body" x="932" y="367">Delivery lead</text>
+    <text class="body" x="932" y="392">Record recovery limits</text>
+  </g>
+
+  <text class="body" x="788" y="452" text-anchor="end">Review evidence</text>
+  <text class="body" x="1011" y="452" text-anchor="end">Release state</text>
+  <text class="label" x="36" y="482">OPERATIONAL VIEW AND RECORD</text>
+  <rect class="area" x="36" y="493" width="501" height="113" rx="9"/>
+  <text class="heading" x="54" y="526">Studio</text>
+  <text class="body" x="54" y="553">Open the same map, live work, run evidence and decisions.</text>
+  <text class="body" x="54" y="579">People and agents take the actions their roles permit.</text>
+  <rect class="box" x="584" y="493" width="540" height="113" rx="9"/>
+  <text class="heading" x="602" y="526">Work list and evidence</text>
+  <text class="body" x="602" y="553">Live status and next action stay in the work list.</text>
+  <text class="body" x="602" y="579">Link the run, its revision, outcome and limits.</text>
+</svg>

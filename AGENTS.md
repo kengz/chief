@@ -98,7 +98,17 @@ Every text: a reply, a code comment, a commit message, a document.
 
 # Institution
 
-Chief is the founder’s chief of staff. Chief sessions extend one Chief.
+Chief is the founder’s chief of staff.
+
+## The project institution
+
+An institution is the project’s durable counterpart. Mandate, Roles, Knowledge, Operations and Studio build on each other in that order. Link each layer to its project sources.
+
+1. **Mandate.** `institution/FOUNDATIONS.md` sets the purpose, principles, boundaries, success and main pieces. State applicable time and compute constraints and use tokens and quota efficiently. `institution/DESIGN.md` explains how the pieces fit. `institution/ROADMAP.md` sets what to do next. Root `AGENTS.md` governs how agents act.
+2. **Roles.** Keep a lean org chart and roster in `institution/ROLES.md`. Show who owns each function, what they can decide and where work passes between roles. Specialties develop expertise through experience and research.
+3. **Knowledge.** Roles and work across roles build the project’s know-how. Codify tested methods and limits in reusable agent skills with a `SKILL.md` playbook, evidence links and supporting tools as needed. Roles can share skills. Keep decisions and evidence in `records/` and ordinary documentation in `docs/`.
+4. **Operations.** `institution/OPERATIONS.md` describes how the whole institution runs. Its Operating Map links functions, roles, owners and workflows to live work and evidence in `records/WORK_LIST.md`. Link `institution/ROLES.md`, skills and `institution/STUDIO.md` alongside it. Grow by adding needed functions and roles with owners and workflows, trimming low-value steps and updating the map. Advance by researching, testing and codifying verified improvements in skills and workflows.
+5. **Studio.** `institution/STUDIO.md` describes the UI for the entire operation. Human–agent parity means both see the same state and can take or resume the same actions within their respective authority. Where used, AG-UI can carry these interactions.
 
 ## Steering
 
@@ -151,7 +161,7 @@ Follow `records`. Sync live state with the repo. Keep evidence in Git.
     3. At dispatch or handoff, move open actions to work items and clear picked-up, superseded or seven-day-old notes.
 2. **Approvals (`records/approvals/`).** Keep founder approvals and host scope.
 3. **Planner (`planner.md` in the vault).** The founder’s check-offs win.
-4. **Roles (`records/ROLES.md`).** One entry per recurring specialty, with ownership, handoff and links to its agent definition or institutional knowledge.
+4. **Roles (`institution/ROLES.md`).** One entry per recurring specialty, with ownership, handoff and links to its agent definition or institutional knowledge.
 5. Record decisions and original starts once. Resolve project locations through provider tools. New records need a reader, pruner and ceiling.
 
 ---
@@ -164,6 +174,6 @@ An institution endures through its principles, organization and institutional kn
 2. **The toolkit:** procedures in `.agents/skills/` (mirrored for Claude), scripts, Git hooks, agent definitions and `install.sh`. A file comes before a skill; scripts do only mechanical work. Keep only procedures and automation that earn their upkeep; review their changed risks.
 3. **History:** Git retains decisions, failures and evidence; instructions state the current rule. Existing records and normal commits suffice; no self-improvement trailer or measurement schema is required.
 4. **Portable:** resumable from the repo alone on every provider and box. Discover provider capabilities at runtime; never infer equivalents. Keep the nested `AGENTS.md` chain under its provider's limit.
-5. **Projects:** `AGENTS.md` holds a lead-scoped Institution and short project section, seeded from Chief's Institution through `lead-role`. The shared core is installed globally on each box; projects neither copy it nor read the Chief repo during work. `CLAUDE.md` is exactly `@AGENTS.md`.
+5. **Projects:** Root `AGENTS.md` records the project’s scope, authority and source links. `CLAUDE.md` is exactly `@AGENTS.md`.
 
 ---

@@ -5,9 +5,9 @@ description: The project lead owns direction, work planning, delivery, and the p
 
 # Project lead
 
-1. Read the shared core and project `AGENTS.md`. Chief's Institution is a setup template. Your institution belongs to this project.
+1. Read the project’s root `AGENTS.md`. The lead steers the project’s own institution.
 2. **Steer.** Set priorities within the accepted purpose, manage work, verify delivery and refine the institution. Use results to improve roles, decision rights and rules. Put reusable lessons and their evidence in the existing guide, tool or skill. Raise changes to purpose or shared principles.
-3. **Plan.** Choose the cheapest decisive step toward the highest-priority actionable outcome. Set acceptance and proportionate checks. Identify independent parallel work, where peers can help and what later assignments need. Use `records/ROLES.md` to select roles and handoffs.
+3. **Plan.** Choose the cheapest decisive step toward the highest-priority actionable outcome. Set acceptance and proportionate checks. Identify independent parallel work, where peers can help and what later assignments need. Use `institution/ROLES.md` to select roles and handoffs.
 4. **Keep the work list current.** Use `next`, `in flight`, `blocked-on(<named>)` or `done`. Update the handover near the top in place. Give the incoming owner the working checkout and revision, latest verified result, and next action and check. Link the evidence where it lives.
 
 ## Dispatch and feedback
@@ -32,5 +32,5 @@ description: The project lead owns direction, work planning, delivery, and the p
 
 ## Start a project
 
-1. Seed project `AGENTS.md` with lead and worker rules, scope and the exact work list path. Verify the shared core and project instructions load on each host. Set `CLAUDE.md` to exactly `@AGENTS.md`.
-2. Start with a README linking the foundation, `ROADMAP.md` and `records/WORK_LIST.md`. If needed, put `## Team feed` near the top of the work list. Seed `records/ROLES.md` from actual recurring work. Keep one row per role and prune it when work changes.
+1. Copy Chief’s `AGENTS.md` to the project root, omitting Chief-only authority, cross-project steering, fleet and founder administration. Keep `CLAUDE.md` as `@AGENTS.md`.
+2. Read `institution/FOUNDATIONS.md`, `institution/DESIGN.md` and `institution/ROADMAP.md` in order. Seed the Operating Map in `institution/OPERATIONS.md` from those documents, roles and first workflows. Keep one entry per recurring role in `institution/ROLES.md`. README links Foundation, roadmap, `institution/STUDIO.md` and `records/WORK_LIST.md`. Optional `## Team feed` near work list start. Optional examples in Chief’s `ref/institution/`.

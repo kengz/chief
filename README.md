@@ -20,7 +20,7 @@ A provider-neutral chief-of-staff toolkit for [Claude Code](https://claude.com/c
     3. `lead-role`: what a project's lead session owns, plus a deck kit for progress decks.
     4. `self-improvement`: practical guidance for introspection, classification, correction, unification and verification; no automatic hook, special trailer or metric ledger.
 4. **Agents** in `.agents/agents/`, which Claude mirrors: `engineer`, `verifier`, `challenger` and `planner-runner`.
-5. **Records:** [work list](records/WORK_LIST.md), [approvals](records/approvals/boxes.md) and [roles](records/ROLES.md). The [planner](planner.md) and [sample project card](projects/example/status.md) show the public starter workspace.
+5. **Records:** [work list](records/WORK_LIST.md), [approvals](records/approvals/boxes.md) and [roles](institution/ROLES.md). The [planner](planner.md) and [sample project card](projects/example/status.md) show the public starter workspace.
 6. **Push protection** in `.githooks/`:
     1. `pre-push` refuses conflict markers, GNU-only shell constructs, dated incident history in skills, unratified edits to `AGENTS.md`, toolkit changes without a `Reviewed-by:` trailer, a changed toolkit script whose own `--selftest` fails, and unlisted remotes.
 
@@ -44,7 +44,7 @@ An existing `~/.claude/CLAUDE.md` that you wrote by hand is left alone; the inst
 ## How the parts fit
 
 1. `AGENTS.md` is the one hand-edited source. The installer generates the global rules from its first sections, so every repo on the box loads Principles, Premises, Method and Codification.
-2. Each project repo has its own `AGENTS.md` with a lead-scoped Institution and a short project section, plus a one-line `CLAUDE.md` import. Use the [project adapter example](guides/project-adapter.md) and the [lead role](.agents/skills/lead-role/SKILL.md) to seed it. Keep the existing project-specific rules and run commands.
+2. Each project repo keeps its own complete project instructions in root `AGENTS.md`, plus a one-line `CLAUDE.md` import. Use the [project adapter](guides/project-adapter.md) and [lead role](.agents/skills/lead-role/SKILL.md) for setup. The [optional references](ref/institution/FOUNDATIONS.md) show how the institution documents fit together.
 3. Chief keeps material decisions, original starts and ownership in the existing work list.
 4. Review is done by someone other than the builder: a verifier asks whether it is right and clear, a challenger asks how it could fail.
 5. `rule-budget` keeps the rules short: adding a rule means cutting or merging another.

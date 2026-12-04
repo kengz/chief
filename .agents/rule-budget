@@ -1,7 +1,7 @@
 # path  ceiling — instruction files and their word ceilings, the context each one costs.
 # Checked by install.sh. Growth past a ceiling cuts or merges a rule instead; raising a
 # ceiling needs a reason in its commit message.
-AGENTS.md 1500
+AGENTS.md 1850
 .agents/skills/fleet/SKILL.md 1000
 .agents/skills/lead-role/SKILL.md 600
 .agents/skills/self-improvement/SKILL.md 400

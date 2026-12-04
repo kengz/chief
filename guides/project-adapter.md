@@ -1,16 +1,10 @@
 # Project adapter
 
-Keep project rules in that project's own `AGENTS.md`. Do not copy the globally installed principles or depend on an adjacent Chief checkout. Keep the project's existing authority boundaries, commands and conventions.
+Keep project instructions in the project’s root `AGENTS.md`. Preserve its authority, commands, local rules and evidence.
 
-1. **Institution.** State that the main project session is the lead. The lead owns the roadmap, specs and integration; engineers own implementation and evidence. Name the work list and make it clear who owns each result.
-2. **Project.** Record the purpose, explicit scope and what evidence would disprove the approach. Link the foundation, roadmap and work list from the README.
-3. **Checks.** Record the actual local build, test and end-to-end checks. Name any separate review or release requirements that apply to this project.
-4. **Provider adapter.** If using Claude Code, make the project's `CLAUDE.md` exactly one line:
+1. Copy the complete Chief instructions into the project root, omitting Chief-only authority, cross-project steering, fleet and founder administration. The lead owns the roadmap, specifications, integration and verified delivery. Engineers own implementation and evidence.
+2. Use `institution/FOUNDATIONS.md`, `institution/DESIGN.md` and `institution/ROADMAP.md` in order. Keep one recurring role per row in `institution/ROLES.md`. Seed the Operating Map in `institution/OPERATIONS.md` from the mandate, roles and first workflows. Link `institution/STUDIO.md` for access and `records/WORK_LIST.md` for live work.
+3. Keep the project’s actual checks and procedures. For existing projects, move the source documents and update links while preserving their content, history and checks. Seed only missing documents.
+4. For Claude Code, make `CLAUDE.md` exactly `@AGENTS.md`. From a fresh project session, verify that root instructions load and the lead can find the current owner, evidence and next action.
 
-    ```text
-    @AGENTS.md
-    ```
-
-5. **Verify.** Check both the globally installed core and the project instructions in the target environment. Verify the lead can locate the current work entry, working revision, evidence and next check.
-
-Read the [lead role](../.agents/skills/lead-role/SKILL.md) for dispatch and handoff. This is a template, not authorization to contact a host, spend money or release work.
+Use the [lead role](../.agents/skills/lead-role/SKILL.md) for dispatch and handoff. Host contact, spending and publication require their own authorization. The [optional examples](../ref/institution/FOUNDATIONS.md) show the layout and one worked slice.

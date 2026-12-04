@@ -12,7 +12,7 @@ description: Chief's records — where each lives under records/, the work list,
 | work list | [`records/WORK_LIST.md`](../../../records/WORK_LIST.md) |
 | approvals | [`records/approvals/`](../../../records/approvals/): `boxes.md` and the live approvals |
 | planner | `planner.md`, in the vault |
-| roles | [`records/ROLES.md`](../../../records/ROLES.md), one entry per recurring specialty |
+| roles | `institution/ROLES.md` in the Chief checkout, one entry per recurring specialty |
 
 Per-record details:
 

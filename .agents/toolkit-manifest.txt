@@ -5,10 +5,10 @@
 a1ad867261979fd680276efb6803e8fddb406c4447b940a4e3a2068a071359f4  .agents/skills/fleet/SKILL.md
 d42044fb8163001a0f59982375f8dea31948ae911f6d7e49dc6cff700167105a  .agents/skills/fleet/new-box.md
 4fe9ca282d6e71b624ec9488cb4a781dd363e3f51aa2e8330ed852be3e3f0666  .agents/skills/fleet/propagate.sh
-50cac967b422b3943cb8b4da6141dd9cf73f248a4fd8039989ff4b45bf06e1e2  .agents/skills/lead-role/SKILL.md
+5a1d29ffae4c660ae64719f5c1d401322290a9a811de8a50de171b599ca8016b  .agents/skills/lead-role/SKILL.md
 246e80abcd0229e23bda3b7f30dbcdf9e76be0f310c262c12bdc580b92eb91c5  .agents/skills/lead-role/deck-kit/DESIGN_SYSTEM.md
 654d3c9fe715724d790ad7d82b7710e44c49f26c83314ce5d8e2fd80096899a4  .agents/skills/lead-role/deck-kit/deck.css
 dd79f8c71fc701f8c1c0e8e2f3169478df58c9e6bd4daa95c2359b1cedc68497  .agents/skills/lead-role/deck-kit/render_deck.py
-6e7c9c66acc61a0ecad075402062f0ee8c289ab1aaf81f312d60ec9708da71d1  .agents/skills/records/SKILL.md
+ee845d846ac3f46c36144a3f91a6ec4112111ae9c0c9fc6725c5e06e100683ef  .agents/skills/records/SKILL.md
 1475fcabe3a5056576197e6ba653e4045b647539ebda4015a8e6201da137371e  .agents/skills/records/intel-sources.example.md
 1e43713c05e93b561c0f09d45e94f9f5b49b63cdc19209f78558f6637664b7ff  .agents/skills/self-improvement/SKILL.md
