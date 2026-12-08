@@ -2,8 +2,8 @@
 123d81ea5d3d43c1958d73caeadc8c25b0430c1ddcc1209390a41db10b0a65b2  .agents/agents/engineer.md
 34a71b589e6e9fc6fb5ec4f42cb733328e6293f8e33e549f6756346d184404a6  .agents/agents/planner-runner.md
 847c846d7c890d4c66305af395355b33fd858b63a6206553c8773c7ee54d5cda  .agents/agents/verifier.md
-a1ad867261979fd680276efb6803e8fddb406c4447b940a4e3a2068a071359f4  .agents/skills/fleet/SKILL.md
-d42044fb8163001a0f59982375f8dea31948ae911f6d7e49dc6cff700167105a  .agents/skills/fleet/new-box.md
+7c8848b02703d120748097c1989bde9e097f9bd2e12d1f58f319d3cb499672fb  .agents/skills/fleet/SKILL.md
+1615208d7dcc18c59a5bafdaf3d6b70036e60c415db3364d433980a7ce22665d  .agents/skills/fleet/new-box.md
 4fe9ca282d6e71b624ec9488cb4a781dd363e3f51aa2e8330ed852be3e3f0666  .agents/skills/fleet/propagate.sh
 5a1d29ffae4c660ae64719f5c1d401322290a9a811de8a50de171b599ca8016b  .agents/skills/lead-role/SKILL.md
 246e80abcd0229e23bda3b7f30dbcdf9e76be0f310c262c12bdc580b92eb91c5  .agents/skills/lead-role/deck-kit/DESIGN_SYSTEM.md
