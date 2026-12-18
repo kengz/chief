@@ -10,6 +10,6 @@ Use one workspace for planning and project context. Keep engineering work, tests
 
 ## File planner and other workspaces
 
-This repository supplies [a file planner](../planner.md) and the [file-planner workflow](../.agents/skills/records/SKILL.md). The starter checks a brief when Chief starts its day; no scheduled service is installed. Configure only the views and sources you use.
+This repository supplies [a file planner](../planner.md) and the [file-planner workflow](../.agents/skills/records/SKILL.md). Choose when the brief earns a run. Use a request, a session start or a milestone that fits the project. The starter installs no scheduled service. Configure only the views and sources you use.
 
 If you replace the file planner with another workspace, first verify access, migration fidelity, task state and a successful readback. Reconcile pending captures and stop the old writer before starting the new one. Preserve the original data. Do not fall back silently or write the same brief twice.

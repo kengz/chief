@@ -1,104 +1,165 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="652" viewBox="0 0 1160 652" role="img" aria-labelledby="title description">
-  <title id="title">Data Dashboard operating map</title>
-  <desc id="description">The mandate guides product, data, engineering, and delivery. Data engineering hands a validated CSV dataset to backend. Backend hands filtered counts to frontend. An independent reviewer checks the browser result before release and support. Verification and recovery evidence go to the work list and inform the agent lead’s next decision. Studio opens that evidence and permitted actions. The product dashboard is the frontend, separate from Studio.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 1091" role="img" aria-labelledby="title desc">
+  <title id="title">Whole-project Operating Map</title>
+  <desc id="desc">Fictional Data Dashboard project. The Founder sets the mandate. The Project Lead coordinates Product and Delivery and Studio Engineering. Product work runs from discovery to pilot and support. Studio supports every stage. Independent Review checks the product and Studio before pilot and release. Results return to the Lead.</desc>
+  <style>
+    text { fill: #132b37; font-family: system-ui, sans-serif }
+    .title { font-size: 30px; font-weight: 700 }
+    .heading { font-size: 23px; font-weight: 700 }
+    .stage { font-size: 21px; font-weight: 650 }
+    .owner { font-size: 16px; font-weight: 650; fill: #17736d }
+    .label { font-size: 17px; fill: #3e5562 }
+    .specialty { font-size: 17px; font-weight: 650 }
+    .card { fill: #fff; stroke: #b7cbd3; stroke-width: 1.5 }
+    .nested { fill: #eff6f8; stroke: #c5d9df }
+    .edge { fill: none; stroke: #536e7b; stroke-width: 2 }
+    .support { fill: none; stroke: #17736d; stroke-width: 2; stroke-dasharray: 5 5 }
+  </style>
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M0 0L10 5L0 10Z" fill="#37627a"/>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10" fill="#536e7b"/>
     </marker>
-    <marker id="feedback" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M0 0L10 5L0 10Z" fill="#745322"/>
+    <marker id="support-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10" fill="#17736d"/>
     </marker>
-    <style>
-      text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #162936; }
-      .title { font-size: 30px; font-weight: 720; }
-      .heading { font-size: 20px; font-weight: 700; }
-      .body { font-size: 16px; fill: #344d5b; }
-      .label { font-size: 15px; font-weight: 700; letter-spacing: 1px; fill: #36566a; }
-      .box { fill: #fff; stroke: #9eb3bf; stroke-width: 1.5; }
-      .area { fill: #ebf2f6; stroke: #9eb3bf; stroke-width: 1.5; }
-      .edge { fill: none; stroke: #37627a; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-      .arrow { marker-end: url(#arrow); }
-    </style>
   </defs>
+  <rect width="740" height="1091" rx="16" fill="#f3f8fa"/>
+  <text class="title" x="24" y="44">Whole-project Operating Map</text>
+  <text class="label" x="24" y="70">Fictional project: Data Dashboard</text>
 
-  <rect x="1" y="1" width="1158" height="650" rx="18" fill="#f7fafb" stroke="#bfced6" stroke-width="2"/>
-  <text class="title" x="36" y="46">Data Dashboard operating map</text>
-
-  <path class="edge arrow" d="M555 120H598"/>
-  <path class="edge" d="M295 156V187H992 M164 187H295"/>
-  <path class="edge arrow" d="M164 187V207"/>
-  <path class="edge arrow" d="M440 187V207"/>
-  <path class="edge arrow" d="M716 187V207"/>
-  <path class="edge arrow" d="M992 187V207"/>
-  <path class="edge arrow" d="M242 356H255"/>
-  <path class="edge arrow" d="M463 356H476"/>
-  <path class="edge arrow" d="M684 356H697"/>
-  <path class="edge arrow" d="M905 356H918"/>
-  <path class="edge arrow" d="M802 416V490"/>
-  <path class="edge arrow" d="M1023 416V490"/>
-  <path class="edge arrow" d="M537 550H580"/>
-  <path class="edge" d="M582 577H539" marker-end="url(#arrow)"/>
-  <path d="M1124 548H1142V119H1126" fill="none" stroke="#745322" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#feedback)"/>
-
-  <g>
-    <rect class="box" x="36" y="81" width="518" height="76" rx="10"/>
-    <text class="heading" x="54" y="112">Mandate</text>
-    <text class="body" x="54" y="139">Make approved data usable as reliable, filtered summaries.</text>
-    <rect x="602" y="81" width="522" height="76" rx="10" fill="#f8efdf" stroke="#b99b69" stroke-width="1.5"/>
-    <text class="heading" x="620" y="112">Agent lead · steering</text>
-    <text class="body" x="620" y="139">Review evidence, then continue, change, stop or reassign work.</text>
+  <g id="project-direction">
+    <path class="edge" d="M365 141 V151" marker-end="url(#arrow)"/>
+    <rect class="card" x="24" y="91" width="690" height="50" rx="10"/>
+    <text class="stage" x="39" y="122">Founder</text>
+    <text class="label" x="229" y="122">Set the mandate, success and decision authority.</text>
+    <rect class="card" x="24" y="154" width="690" height="50" rx="10"/>
+    <text class="stage" x="39" y="185">Project Lead</text>
+    <text class="label" x="229" y="185">Choose outcomes, assign owners and integrate.</text>
+    <g class="edge" marker-end="url(#arrow)">
+      <path d="M365 204 V220 H198 V238"/>
+      <path d="M365 220 H579 V238"/>
+    </g>
   </g>
 
-  <text class="label" x="36" y="181">AREAS AND FUNCTIONS</text>
-  <g>
-    <rect class="area" x="36" y="211" width="257" height="60" rx="8"/>
-    <text class="heading" x="50" y="236">Product and research</text>
-    <text class="body" x="50" y="258">User needs and checks</text>
-    <rect class="area" x="312" y="211" width="257" height="60" rx="8"/>
-    <text class="heading" x="326" y="236">Data</text>
-    <text class="body" x="326" y="258">Permission, intake and quality</text>
-    <rect class="area" x="588" y="211" width="257" height="60" rx="8"/>
-    <text class="heading" x="602" y="236">Engineering</text>
-    <text class="body" x="602" y="258">API and browser delivery</text>
-    <rect class="area" x="864" y="211" width="260" height="60" rx="8"/>
-    <text class="heading" x="878" y="236">Delivery and support</text>
-    <text class="body" x="878" y="258">Review, release and recovery</text>
+  <g id="project-workflows" transform="translate(0 150)">
+    <text class="heading" x="24" y="107">Product and Delivery</text>
+    <text class="heading" x="445" y="107">Studio Engineering</text>
+
+    <!-- The dashed rail joins every dashboard stage to Studio. -->
+    <g id="stage-order" class="edge" marker-end="url(#arrow)">
+      <path d="M198 213 V231"/>
+      <path d="M198 380 V398"/>
+      <path d="M198 546 V564"/>
+      <path d="M198 672 V690"/>
+      <path d="M579 213 V263"/>
+      <path d="M579 358 V408"/>
+      <path d="M579 503 V553"/>
+      <path d="M444 502 H388 V683 H201"/>
+    </g>
+    <g id="studio-support" class="support">
+      <path d="M410 170 V729"/>
+      <g marker-end="url(#support-arrow)">
+        <path d="M410 170 H376"/>
+        <path d="M410 301 H376"/>
+        <path d="M410 468 H376"/>
+        <path d="M410 620 H376"/>
+        <path d="M410 729 H376"/>
+        <path d="M410 170 H442"/>
+        <path d="M444 610 H412"/>
+      </g>
+    </g>
+
+    <g id="define-question" transform="translate(24 127)">
+      <rect class="card" width="350" height="86" rx="10"/>
+      <text class="stage" x="12" y="26">Discover and define</text>
+      <text class="owner" x="12" y="50">Product</text>
+      <text class="label" x="12" y="74">Observe use and choose a test.</text>
+    </g>
+    <g id="admit-data" transform="translate(24 234)">
+      <rect class="card" width="350" height="146" rx="10"/>
+      <text class="stage" x="12" y="26">Admit and validate data</text>
+      <text class="owner" x="12" y="48">Data Engineering</text>
+
+      <g id="permission" transform="translate(12 58)">
+        <rect class="nested" width="326" height="28" rx="5"/>
+        <text class="specialty" x="8" y="20">Permission and provenance</text>
+      </g>
+      <g id="schema" transform="translate(12 90)">
+        <rect class="nested" width="326" height="28" rx="5"/>
+        <text class="specialty" x="8" y="20">Schema and retry</text>
+      </g>
+      <text class="label" x="12" y="136">Show import progress and retry.</text>
+    </g>
+    <g id="reconcile" transform="translate(24 401)">
+      <rect class="card" width="350" height="145" rx="10"/>
+      <text class="stage" x="12" y="26">Reconcile the summary</text>
+      <text class="owner" x="12" y="48">Analytics</text>
+
+      <g id="fixture-totals" transform="translate(12 58)">
+        <rect class="nested" width="326" height="28" rx="5"/>
+        <text class="specialty" x="8" y="20">Independent fixture totals</text>
+      </g>
+      <g id="boundary-cases" transform="translate(12 90)">
+        <rect class="nested" width="326" height="28" rx="5"/>
+        <text class="specialty" x="8" y="20">Boundary and exclusion cases</text>
+      </g>
+      <text class="label" x="12" y="135">Compare totals on the same fixture.</text>
+    </g>
+    <g id="present" transform="translate(24 567)">
+      <rect class="card" width="350" height="105" rx="10"/>
+      <text class="stage" x="12" y="26">Build and verify the product</text>
+      <text class="owner" x="12" y="50">Backend → Frontend</text>
+      <text class="label" x="12" y="74">Serve the filtered API.</text>
+      <text class="label" x="12" y="96">Verify its totals in the browser.</text>
+    </g>
+
+    <g id="pilot" transform="translate(24 693)">
+      <rect class="card" width="350" height="79" rx="10"/>
+      <text class="stage" x="12" y="25">Pilot and support</text>
+      <text class="owner" x="12" y="47">Delivery Lead</text>
+      <text class="label" x="12" y="69">Pilot after review and resolve issues.</text>
+    </g>
+
+    <g id="capture" transform="translate(444 127)">
+      <rect class="card" width="270" height="86" rx="10"/>
+      <text class="stage" x="12" y="26">Capture a need</text>
+      <text class="owner" x="12" y="50">Project Lead</text>
+      <text class="label" x="12" y="74">Link the item and dataset.</text>
+    </g>
+    <g id="integrate" transform="translate(444 266)">
+      <rect class="card" width="270" height="92" rx="10"/>
+      <text class="stage" x="12" y="26">Build and integrate</text>
+      <text class="owner" x="12" y="50">Studio Engineering</text>
+      <text class="label" x="12" y="76">Connect the tool and run.</text>
+    </g>
+    <g id="review" transform="translate(444 411)">
+      <rect class="card" width="270" height="92" rx="10"/>
+      <text class="stage" x="12" y="26">Review before release</text>
+      <text class="owner" x="12" y="50">Independent Review</text>
+      <text class="label" x="12" y="76">Check the product and Studio.</text>
+    </g>
+    <g id="deliver" transform="translate(444 556)">
+      <rect class="card" width="270" height="109" rx="10"/>
+      <text class="stage" x="12" y="26">Deliver and learn</text>
+      <text class="owner" x="12" y="50">Delivery Lead</text>
+      <text class="label" x="12" y="75">Verify release and rollback.</text>
+      <text class="label" x="12" y="97">Return evidence to the lead.</text>
+    </g>
+
   </g>
 
-  <text class="label" x="36" y="300">OWNED WORKFLOW · CSV TO BROWSER</text>
-  <text class="body" x="432" y="300">One slice across the areas above</text>
-  <g>
-    <rect class="box" x="36" y="315" width="206" height="101" rx="8"/>
-    <text class="heading" x="48" y="342">Validate intake</text>
-    <text class="body" x="48" y="367">Data engineering</text>
-    <text class="body" x="48" y="392">Pass dataset version</text>
-    <rect class="box" x="257" y="315" width="206" height="101" rx="8"/>
-    <text class="heading" x="269" y="342">Serve summaries</text>
-    <text class="body" x="269" y="367">Backend</text>
-    <text class="body" x="269" y="392">Pass filtered counts</text>
-    <rect class="box" x="478" y="315" width="206" height="101" rx="8"/>
-    <text class="heading" x="490" y="342">Show the trend</text>
-    <text class="body" x="490" y="367">Frontend</text>
-    <text class="body" x="490" y="392">Product dashboard</text>
-    <rect class="box" x="699" y="315" width="206" height="101" rx="8"/>
-    <text class="heading" x="711" y="342">Verify the slice</text>
-    <text class="body" x="711" y="367">Independent reviewer</text>
-    <text class="body" x="711" y="392">Check counts and retry</text>
-    <rect class="box" x="920" y="315" width="204" height="101" rx="8"/>
-    <text class="heading" x="932" y="342">Release &amp; support</text>
-    <text class="body" x="932" y="367">Delivery lead</text>
-    <text class="body" x="932" y="392">Record recovery limits</text>
+  <g id="review-and-learning">
+    <g class="edge">
+      <path d="M198 922 V937 H365"/>
+      <path d="M579 815 V937 H365 V951" marker-end="url(#arrow)"/>
+    </g>
+    <rect class="card" x="24" y="954" width="690" height="76" rx="10"/>
+    <text class="stage" x="39" y="984">Learn from delivery</text>
+    <text class="label" x="39" y="1011">Lead and specialties use the results to choose what to improve.</text>
+    <path class="support" d="M714 990 H728 V179 H717" marker-end="url(#support-arrow)"/>
   </g>
 
-  <text class="body" x="788" y="452" text-anchor="end">Review evidence</text>
-  <text class="body" x="1011" y="452" text-anchor="end">Release state</text>
-  <text class="label" x="36" y="482">OPERATIONAL VIEW AND RECORD</text>
-  <rect class="area" x="36" y="493" width="501" height="113" rx="9"/>
-  <text class="heading" x="54" y="526">Studio</text>
-  <text class="body" x="54" y="553">Open the same map, live work, run evidence and decisions.</text>
-  <text class="body" x="54" y="579">People and agents take the actions their roles permit.</text>
-  <rect class="box" x="584" y="493" width="540" height="113" rx="9"/>
-  <text class="heading" x="602" y="526">Work list and evidence</text>
-  <text class="body" x="602" y="553">Live status and next action stay in the work list.</text>
-  <text class="body" x="602" y="579">Link the run, its revision, outcome and limits.</text>
+  <path class="edge" d="M24 1053 H61" marker-end="url(#arrow)"/>
+  <text class="label" x="74" y="1059">Work handoff</text>
+  <path class="support" d="M267 1053 H304" marker-end="url(#support-arrow)"/>
+  <text class="label" x="318" y="1059">Studio support and feedback</text>
 </svg>

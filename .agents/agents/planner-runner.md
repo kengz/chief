@@ -1,6 +1,6 @@
 ---
 name: planner-runner
-description: Chief only — never installed on a project box, never spawned by a lead. Runs the whole daily planner cycle and returns its report: sync, archive, sweep, the checks, the planner write. Dispatched in the background by the `records` skill.
+description: Chief only — never installed on a project box, never spawned by a lead. Runs the planner cycle and returns its report: sync, archive, sweep, the checks, the planner write. Dispatched in the background by the `records` skill.
 tools: Read, Write, Edit, Bash, WebSearch, WebFetch
 model: sonnet
 ---

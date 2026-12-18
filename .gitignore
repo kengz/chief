@@ -12,6 +12,13 @@
 /guides/*
 !/guides/project-adapter.md
 !/guides/workspace.md
+!/ref/
+/ref/*
+!/ref/studio/
+/ref/studio/*
+!/ref/studio/README.md
+!/ref/studio/OperatingMap.tsx
+!/ref/studio/operating-map.css
 !/install.sh
 !/records/
 !/planner.md
