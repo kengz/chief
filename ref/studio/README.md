@@ -59,6 +59,16 @@ export function DashboardMap() {
 
 Chief maintains the shared design system. Studio Engineering owns each project's interaction design, theme, components, and adoption checks. [Operations](../institution/OPERATIONS.md#operating-map) owns the workflows and handoffs. Specialty owners supply evidence and its limits. The [shared software skill](../../.agents/skills/general-software-work/SKILL.md) defines the browser stack and how to seed a project.
 
+### Frontend design standards
+
+1. **Compose with a grid system.** Use alignment, spacing, and scale to show what belongs together and what matters most. Line up related headings, controls, and plot areas. When plots share a clock, align their time scales, markers, and scrubber. [Apple’s layout guidance](https://developer.apple.com/design/human-interface-guidelines/layout)
+
+2. **Apply Dieter Rams’s principles of good design.** Make the interface useful, understandable, and unobtrusive. Care about every detail and use as little design as possible. When adding something, reconsider the whole composition. Say each thing once and remove repeated headings, labels, readouts, and controls. [Dieter Rams’s ten principles](https://www.vitsoe.com/us/about/good-design)
+
+3. **Make the work effortless to understand.** Do the work of organizing information for the user. Make the main subject obvious, show the evidence that belongs with it, and make any necessary action easy to find and predict. **Carry the design through every state.** Preserve the visual hierarchy and the relationships that make the view clear as people select, inspect, or resize it.
+    1. Put essentials in view by default. Reveal further detail beside the subject so people can keep their place.
+    2. Use familiar controls, one per action, where their effect is clear. Remove button banks, avoidable dropdowns, and links or view changes that make people hunt for information that belongs here. [Apple on simplicity, familiarity, and craft](https://developer.apple.com/videos/play/wwdc2026/250/)
+
 ### Visual language
 
 1. Use **Linear-style UI** as the shared Studio direction. Use clear sans-serif typography, consistent spacing, quiet navigation, and thin borders. Give the work, evidence, or user task the main surface. [Linear’s design reference](https://linear.app/now/how-we-redesigned-the-linear-ui)

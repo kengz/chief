@@ -6,6 +6,16 @@ Use one unified Studio per project. Give it the distinct views the work needs. T
 
 Use the [shared Studio design system](https://github.com/kengz/chief/blob/main/ref/studio/README.md#design-system) for components, Linear-style visuals, and motion. Keep the same page hierarchy, navigation and control treatments where the work is comparable. Give each project's evidence the main surface and record its approved palette and distinctive details here.
 
+## Frontend design standards
+
+1. **Compose with a grid system.** Use alignment, spacing, and scale to show what belongs together and what matters most. Line up related headings, controls, and plot areas. When plots share a clock, align their time scales, markers, and scrubber. [Apple’s layout guidance](https://developer.apple.com/design/human-interface-guidelines/layout)
+
+2. **Apply Dieter Rams’s principles of good design.** Make the interface useful, understandable, and unobtrusive. Care about every detail and use as little design as possible. When adding something, reconsider the whole composition. Say each thing once and remove repeated headings, labels, readouts, and controls. [Dieter Rams’s ten principles](https://www.vitsoe.com/us/about/good-design)
+
+3. **Make the work effortless to understand.** Do the work of organizing information for the user. Make the main subject obvious, show the evidence that belongs with it, and make any necessary action easy to find and predict. **Carry the design through every state.** Preserve the visual hierarchy and the relationships that make the view clear as people select, inspect, or resize it.
+    1. Put essentials in view by default. Reveal further detail beside the subject so people can keep their place.
+    2. Use familiar controls, one per action, where their effect is clear. Remove button banks, avoidable dropdowns, and links or view changes that make people hunt for information that belongs here. [Apple on simplicity, familiarity, and craft](https://developer.apple.com/videos/play/wwdc2026/250/)
+
 ## Project design system
 
 1. Record the approved theme, typefaces and fallbacks, and light and dark palette tokens for surfaces, text, borders, accents, focus, and status. Describe where signature finishes apply and which colors are reserved for the project’s data or evidence.
