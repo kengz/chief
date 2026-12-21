@@ -23,6 +23,8 @@ Use the [shared Studio design system](https://github.com/kengz/chief/blob/main/r
 3. Link a working view or Elements reference that shows the theme in use. Check the normal entry on phone and desktop in each supported mode. Cover readable text, hover, focus, selected and disabled states, and motion in both directions with reduced-motion support.
 4. [Design](DESIGN.md) and [Operations](OPERATIONS.md) define the project's capabilities, relationships and workflow. Apply the shared patterns for [working views](https://github.com/kengz/chief/blob/main/ref/studio/README.md#working-views) and [visualization](https://github.com/kengz/chief/blob/main/ref/studio/README.md#visualization) to their presentation. Keep the project's evidence, meanings and units in its working examples.
 
+5. Apply the shared [visual hierarchy](https://github.com/kengz/chief/blob/main/ref/studio/README.md#visual-language), [working-view](https://github.com/kengz/chief/blob/main/ref/studio/README.md#working-views) and [playback evidence](https://github.com/kengz/chief/blob/main/ref/studio/README.md#visualization) guidance to the project's own theme, controls and recorded cases.
+
 ## Views
 
 | View | What it shows | Work it supports |

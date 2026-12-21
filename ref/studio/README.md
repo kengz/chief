@@ -77,6 +77,8 @@ Chief maintains the shared design system. Studio Engineering owns each project's
 4. Use the project's approved theme and working visual reference for its palette and finishes. Reserve colors with domain meaning for the work they explain. A neutral frame can let distinct colors carry measured magnitudes and warnings.
 5. Show each reused component in a working view or component reference. Include its meaningful states, such as idle, selected, open, disabled, loading, missing, or failed. Use the same component and state names in the reference and in the product.
 
+6. Distinguish group headings, numbered panels and subordinate viewer or chart titles through a consistent type hierarchy. Use the theme accent for panel identity and selection, with a non-color selection cue. Keep selected tree rows the same size as other rows. Reuse one compact hierarchy and one control pattern for the same interaction.
+
 ### Working views
 
 1. Start with the decision the person needs to make and the evidence they need to make it. Make that evidence and its primary action easy to find from the normal entry. Put supporting comparisons and methods where the person can reach them from the result.
@@ -84,6 +86,8 @@ Chief maintains the shared design system. Studio Engineering owns each project's
 3. Give each navigation level and primary control one home. Keep global destinations in the header, stage selection in the workflow, and evidence controls next to the view they change. Follow the Operating Map for workflow names and use stable identities for routes. Back and reload restore the same context when the source is still available.
 4. Use the first meaningful view to show the subject's current state and the most important evidence or limitation. Within evidence views, prioritize the selected event and let the engineer request a different view or finer detail. Review the entire screen so useful additions do not push the primary task out of view.
 5. Name the event on a control that opens a saved comparison. In an import recovery view, lead with the recorded outcome and the validation limit that governed it. Put supporting count comparisons below.
+
+6. Use full names at first sight and short forms on compact controls. Keep content discoverable within its owning panel.
 
 ### Motion
 
@@ -99,6 +103,8 @@ Chief maintains the shared design system. Studio Engineering owns each project's
 3. Use perceptually ordered color for quantities that go from low to high. Center a diverging scale on a value with a defined meaning, such as zero for a signed load. Pair color with visible labels, markers or patterns. Distinguish the different quantities in a scene, such as contact force, surface pressure and stress within a part. [Crameri and colleagues on scientific color](https://pubmed.ncbi.nlm.nih.gov/33116149/)
 4. Mark estimates, assumptions and unavailable fields at the point of use. Keep the result linked to its evidence and the action or comparison it informs. Give precise details on demand when they help make the decision.
 5. In the sample dashboard, selecting an import event keeps the same dataset version and time in the trace and event detail. Switching back returns to that event even when the displayed summary spans a wider period.
+
+6. Check the settled framing and fixed readout placement throughout playback. Show zero only when supported by the source; distinguish it from missing evidence.
 
 ### Shared patterns
 
