@@ -104,7 +104,7 @@ Chief maintains the shared design system. Studio Engineering owns each project's
 4. Mark estimates, assumptions and unavailable fields at the point of use. Keep the result linked to its evidence and the action or comparison it informs. Give precise details on demand when they help make the decision.
 5. In the sample dashboard, selecting an import event keeps the same dataset version and time in the trace and event detail. Switching back returns to that event even when the displayed summary spans a wider period.
 
-6. Check the settled framing and fixed readout placement throughout playback. Show zero only when supported by the source; distinguish it from missing evidence.
+6. Center replayed subjects under their full names and use matched framing for comparable views. Check that framing and scale stay settled through playback unless the viewer changes them. Keep labeled readout rows in fixed positions at rest and during playback. Match quantitative colors to a declared legend; distinguish exact zero, small nonzero values and missing evidence. Check each state against the source.
 
 ### Shared patterns
 
