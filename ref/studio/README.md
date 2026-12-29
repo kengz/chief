@@ -89,6 +89,8 @@ Chief maintains the shared design system. Studio Engineering owns each project's
 
 6. Use full names at first sight and short forms on compact controls. Keep content discoverable within its owning panel.
 
+7. In a 3D inspection view, start each rotation around the visible surface under the current canvas center, including after pan or zoom, and hold that point through the gesture. If the center is empty, retain the previous depth along the center ray. A preset sets the starting frame only. Check mouse, touch and keyboard rotation after pan and zoom, including empty space, without changing the view or selected evidence.
+
 ### Motion
 
 1. Keep the shared header and unchanged content steady. Transition from the current visible state when an element appears, moves, resizes or leaves. A second action can interrupt from that state.
